@@ -1588,3 +1588,16 @@ button {
     clip-path: none !important;
   }
 }
+
+
+/* Photo presentation: subtle, natural colour and contrast correction.
+   Original image files remain unchanged; these adjustments affect display only. */
+.hero-portrait-img,
+.figure-frame img,
+.leader-frame img,
+.aside-photo img,
+.g-media img,
+.lb-img {
+  filter: saturate(1.08) contrast(1.04) brightness(1.015);
+  image-rendering: auto;
+}
