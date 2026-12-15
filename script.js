@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SAMMASATI MEDITATION CENTER — PADUA, ITALY
+   SAMMA SATHI MEDITATION CENTER — PADUA, ITALY
    Modular Vanilla JavaScript: Bilingual i18n (IT/EN), Lightbox, Navigation
    ========================================================================== */
 
@@ -12,27 +12,27 @@
   const TRANSLATIONS = {
     it: {
       meta: {
-        title: 'Sammasati Meditation Center — Padova, Italia | Tempio Buddhista Theravada',
+        title: 'Samma Sathi Meditation Center — Padova, Italia | Tempio Buddhista Theravada',
         description:
-          'Sammasati Meditation Center a Padova, Italia. Tempio buddhista Theravada fondato nel 2016 dal Rev. Gammedagama Piyadassi Thero, dedicato alla meditazione, al Dhamma e alla comunità.'
+          'Samma Sathi Meditation Center a Padova, Italia. Tempio buddhista Theravada fondato nel 2016 dal Rev. Gammedagama Piyadassi Thero, dedicato alla meditazione, al Dhamma e alla comunità.'
       },
       whatsapp: {
         donate:
-          'Buongiorno, vorrei ricevere informazioni su come sostenere il Sammasati Meditation Center con una donazione. Grazie.',
+          'Buongiorno, vorrei ricevere informazioni su come sostenere il Samma Sathi Meditation Center con una donazione. Grazie.',
         contact:
-          'Buongiorno, vorrei ricevere maggiori informazioni sul Sammasati Meditation Center di Padova. Grazie.'
+          'Buongiorno, vorrei ricevere maggiori informazioni sul Samma Sathi Meditation Center di Padova. Grazie.'
       },
       a11y: {
         skip: 'Vai al contenuto principale',
-        brandHome: 'Sammasati Meditation Center - Home',
+        brandHome: 'Samma Sathi Meditation Center - Home',
         mainNav: 'Navigazione principale',
         mobileNav: 'Menu mobile',
         langSwitcher: 'Seleziona lingua',
         openMenu: 'Apri menu di navigazione',
         closeMenu: 'Chiudi menu di navigazione',
-        whatsapp: 'Contatta il Sammasati Meditation Center su WhatsApp',
-        facebook: 'Visita la pagina Facebook ufficiale del Sammasati Meditation Center',
-        youtube: 'Visita il canale YouTube ufficiale del Sammasati Meditation Center',
+        whatsapp: 'Contatta il Samma Sathi Meditation Center su WhatsApp',
+        facebook: 'Visita la pagina Facebook ufficiale del Samma Sathi Meditation Center',
+        youtube: 'Visita il canale YouTube ufficiale del Samma Sathi Meditation Center',
         footerNav: 'Navigazione footer',
         lightbox: 'Galleria fotografica',
         closeLightbox: 'Chiudi galleria',
@@ -41,11 +41,11 @@
         backToTop: 'Torna in alto'
       },
       alt: {
-        logo: 'Logo ufficiale del Sammasati Meditation Center',
+        logo: 'Logo ufficiale del Samma Sathi Meditation Center',
         founderHero:
-          'Ritratto del Rev. Gammedagama Piyadassi Thero, Fondatore e Abate del Sammasati Meditation Center Padova, Italia',
+          'Ritratto del Rev. Gammedagama Piyadassi Thero, Fondatore e Abate del Samma Sathi Meditation Center Padova, Italia',
         founderProfile: 'Ritratto del Rev. Gammedagama Piyadassi Thero',
-        gallery01: 'Statua del Buddha e altare del Sammasati Meditation Center',
+        gallery01: 'Statua del Buddha e altare del Samma Sathi Meditation Center',
         gallery02: 'Monaci e comunità con un dipinto raffigurante il Buddha',
         gallery03: "Attività religiosa con monaci e ospiti davanti all'altare del Buddha",
         gallery04: 'Monaci riuniti nella sala del tempio durante un incontro religioso',
@@ -65,7 +65,7 @@
         languageLabel: 'Lingua'
       },
       hero: {
-        eyebrow: 'SAMMASATI MEDITATION CENTER',
+        eyebrow: 'SAMMA SATHI MEDITATION CENTER',
         titleStart: 'UN CAMMINO DI',
         titleAccent: 'PACE, SAGGEZZA',
         titleEnd: 'E COMPASSIONE',
@@ -83,10 +83,10 @@
         title: 'LA NOSTRA STORIA',
         estKicker: 'FONDATO NEL',
         estPlace: 'Padova, Italia',
-        photoCaption: 'Altare e statua del Buddha — Sammasati Meditation Center, Padova',
+        photoCaption: 'Altare e statua del Buddha — Samma Sathi Meditation Center, Padova',
         statement:
           "Un rifugio spirituale radicato nella tradizione buddhista Theravada, dedicato alla pratica della meditazione, all'educazione al Dhamma e al servizio verso la comunità.",
-        p1: 'Fondato nel 2016 a Padova, il Sammasati Meditation Center Padua Italy offre un ambiente silenzioso e accogliente in cui coltivare consapevolezza, saggezza e compassione attraverso gli insegnamenti autentici del Buddha.',
+        p1: 'Fondato nel 2016 a Padova, il Samma Sathi Meditation Center Padua Italy offre un ambiente silenzioso e accogliente in cui coltivare consapevolezza, saggezza e compassione attraverso gli insegnamenti autentici del Buddha.',
         p2: 'Il Centro sostiene la crescita spirituale di individui e famiglie mediante incontri di meditazione, studio del Dhamma, attività religiose tradizionali e iniziative di sostegno comunitario aperte a tutti.',
         fact1Label: 'Nome Ufficiale',
         fact2Label: 'Località',
@@ -98,8 +98,8 @@
         eyebrow: '02 — GUIDA SPIRITUALE',
         sectionTitle: 'IL MONACO FONDATORE',
         role: 'Fondatore e Abate',
-        bio1: 'Fondatore e guida spirituale (Chief Incumbent) del Sammasati Meditation Center di Padova, il Rev. Gammedagama Piyadassi Thero accompagna la comunità nella pratica della meditazione, nello studio del Dhamma e nelle osservanze della tradizione buddhista Theravada.',
-        bio2: "Ordinato monaco buddhista l'8 ottobre 1981, ha ricevuto l'Ordinazione Superiore (Upasampada) il 27 luglio 1993. Giunto in Italia nel 2002, ha fondato nel 2016 il Sammasati Meditation Center a Padova.",
+        bio1: 'Fondatore e guida spirituale (Chief Incumbent) del Samma Sathi Meditation Center di Padova, il Rev. Gammedagama Piyadassi Thero accompagna la comunità nella pratica della meditazione, nello studio del Dhamma e nelle osservanze della tradizione buddhista Theravada.',
+        bio2: "Ordinato monaco buddhista l'8 ottobre 1981, ha ricevuto l'Ordinazione Superiore (Upasampada) il 27 luglio 1993. Giunto in Italia nel 2002, ha fondato nel 2016 il Samma Sathi Meditation Center a Padova.",
         timelineHeading: 'PERCORSO MONASTICO',
         t1Date: '08 Ottobre 1981',
         t1Desc: 'Ordinazione come monaco buddhista',
@@ -108,7 +108,7 @@
         t3Date: '2002',
         t3Desc: 'Arrivo in Italia',
         t4Date: '2016',
-        t4Desc: 'Fondazione del Sammasati Meditation Center Padova, Italia'
+        t4Desc: 'Fondazione del Samma Sathi Meditation Center Padova, Italia'
       },
       programs: {
         eyebrow: '03 — ATTIVITÀ E SERVIZI',
@@ -189,27 +189,27 @@
 
     en: {
       meta: {
-        title: 'Sammasati Meditation Center — Padua, Italy | Theravada Buddhist Temple',
+        title: 'Samma Sathi Meditation Center — Padua, Italy | Theravada Buddhist Temple',
         description:
-          'Sammasati Meditation Center in Padua, Italy. A Theravada Buddhist temple established in 2016 by Rev. Gammedagama Piyadassi Thero, dedicated to meditation, Dhamma education, and community service.'
+          'Samma Sathi Meditation Center in Padua, Italy. A Theravada Buddhist temple established in 2016 by Rev. Gammedagama Piyadassi Thero, dedicated to meditation, Dhamma education, and community service.'
       },
       whatsapp: {
         donate:
-          'Hello, I would like to receive information about supporting Sammasati Meditation Center through a donation. Thank you.',
+          'Hello, I would like to receive information about supporting Samma Sathi Meditation Center through a donation. Thank you.',
         contact:
-          'Hello, I would like to receive more information about Sammasati Meditation Center in Padua, Italy. Thank you.'
+          'Hello, I would like to receive more information about Samma Sathi Meditation Center in Padua, Italy. Thank you.'
       },
       a11y: {
         skip: 'Skip to main content',
-        brandHome: 'Sammasati Meditation Center - Home',
+        brandHome: 'Samma Sathi Meditation Center - Home',
         mainNav: 'Main navigation',
         mobileNav: 'Mobile menu',
         langSwitcher: 'Select language',
         openMenu: 'Open navigation menu',
         closeMenu: 'Close navigation menu',
-        whatsapp: 'Contact Sammasati Meditation Center on WhatsApp',
-        facebook: 'Visit the official Facebook page of Sammasati Meditation Center',
-        youtube: 'Visit the official YouTube channel of Sammasati Meditation Center',
+        whatsapp: 'Contact Samma Sathi Meditation Center on WhatsApp',
+        facebook: 'Visit the official Facebook page of Samma Sathi Meditation Center',
+        youtube: 'Visit the official YouTube channel of Samma Sathi Meditation Center',
         footerNav: 'Footer navigation',
         lightbox: 'Photo gallery',
         closeLightbox: 'Close gallery',
@@ -218,11 +218,11 @@
         backToTop: 'Back to top'
       },
       alt: {
-        logo: 'Official logo of Sammasati Meditation Center',
+        logo: 'Official logo of Samma Sathi Meditation Center',
         founderHero:
-          'Portrait of Rev. Gammedagama Piyadassi Thero, Founder and Chief Incumbent of Sammasati Meditation Center Padua Italy',
+          'Portrait of Rev. Gammedagama Piyadassi Thero, Founder and Chief Incumbent of Samma Sathi Meditation Center Padua Italy',
         founderProfile: 'Portrait of Rev. Gammedagama Piyadassi Thero',
-        gallery01: 'Buddha statue and altar at Sammasati Meditation Center',
+        gallery01: 'Buddha statue and altar at Samma Sathi Meditation Center',
         gallery02: 'Monks and community members with a Buddha painting at the temple',
         gallery03: 'Religious activity with monks and visitors before the Buddha altar',
         gallery04: 'Monks gathered inside the temple hall during a religious event',
@@ -242,7 +242,7 @@
         languageLabel: 'Language'
       },
       hero: {
-        eyebrow: 'SAMMASATI MEDITATION CENTER',
+        eyebrow: 'SAMMA SATHI MEDITATION CENTER',
         titleStart: 'A JOURNEY OF',
         titleAccent: 'PEACE, WISDOM',
         titleEnd: '& COMPASSION',
@@ -260,10 +260,10 @@
         title: 'OUR STORY',
         estKicker: 'ESTABLISHED',
         estPlace: 'Padua, Italy',
-        photoCaption: 'Buddha statue and shrine — Sammasati Meditation Center, Padua',
+        photoCaption: 'Buddha statue and shrine — Samma Sathi Meditation Center, Padua',
         statement:
           'A Theravada Buddhist spiritual sanctuary dedicated to the teachings of the Buddha, meditation, Dhamma education, and compassionate service to the community.',
-        p1: 'Established in 2016 in Padua, Italy, Sammasati Meditation Center Padua Italy offers a quiet, welcoming refuge for cultivating mindfulness, wisdom, and compassion through authentic Buddhist practice.',
+        p1: 'Established in 2016 in Padua, Italy, Samma Sathi Meditation Center Padua Italy offers a quiet, welcoming refuge for cultivating mindfulness, wisdom, and compassion through authentic Buddhist practice.',
         p2: 'The center supports individuals and families through guided meditation, Dhamma study, traditional religious observances, and community initiatives open to all.',
         fact1Label: 'Official Name',
         fact2Label: 'Location',
@@ -275,8 +275,8 @@
         eyebrow: '02 — SPIRITUAL LEADER',
         sectionTitle: 'OUR SPIRITUAL LEADER',
         role: 'Founder & Chief Incumbent',
-        bio1: 'Founder and Chief Incumbent of Sammasati Meditation Center Padua Italy, Rev. Gammedagama Piyadassi Thero guides the community in meditation practice, Dhamma study, and the observances of the Theravada Buddhist tradition.',
-        bio2: 'Ordained as a Buddhist monk on 08 October 1981, he received Higher Ordination (Upasampada) on 27 July 1993. Arriving in Italy in 2002, he established Sammasati Meditation Center in Padua in 2016.',
+        bio1: 'Founder and Chief Incumbent of Samma Sathi Meditation Center Padua Italy, Rev. Gammedagama Piyadassi Thero guides the community in meditation practice, Dhamma study, and the observances of the Theravada Buddhist tradition.',
+        bio2: 'Ordained as a Buddhist monk on 08 October 1981, he received Higher Ordination (Upasampada) on 27 July 1993. Arriving in Italy in 2002, he established Samma Sathi Meditation Center in Padua in 2016.',
         timelineHeading: 'MONASTIC JOURNEY',
         t1Date: '08 October 1981',
         t1Desc: 'Ordination as a Buddhist monk',
@@ -285,7 +285,7 @@
         t3Date: '2002',
         t3Desc: 'Arrival in Italy',
         t4Date: '2016',
-        t4Desc: 'Establishment of Sammasati Meditation Center Padua Italy'
+        t4Desc: 'Establishment of Samma Sathi Meditation Center Padua Italy'
       },
       programs: {
         eyebrow: '03 — PROGRAMS & SERVICES',
@@ -411,6 +411,15 @@
 
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute('content', dict.meta.description);
+
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute('content', dict.meta.title);
+      const ogDescription = document.querySelector('meta[property="og:description"]');
+      if (ogDescription) ogDescription.setAttribute('content', dict.meta.description);
+      const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twitterTitle) twitterTitle.setAttribute('content', dict.meta.title);
+      const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+      if (twitterDescription) twitterDescription.setAttribute('content', dict.meta.description);
 
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
         const val = getValue(dict, el.getAttribute('data-i18n'));
