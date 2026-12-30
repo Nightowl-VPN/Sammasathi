@@ -184,6 +184,24 @@
         intro:
           'Tempio buddhista Theravada a Padova, fondato nel 2016 — un luogo di pace, consapevolezza, saggezza e compassione.',
         rights: 'Tutti i diritti riservati.'
+      },
+      newYear: {
+        eyebrow: 'AVVISO SPECIALE · 31 DICEMBRE 2026 — 1 GENNAIO 2027',
+        title: 'CAPODANNO 2027',
+        intro: 'Recitazione del Pirit di Benedizione e Programma Spirituale Speciale',
+        decDay: 'GIOVEDÌ',
+        decDate: '31 DICEMBRE 2026',
+        dec31_7: 'Offerta di Kiribath (piatto tradizionale)',
+        dec31_1030: 'Venerazione del Buddha di Mezzogiorno (Offerta e Preghiera)',
+        dec31_17: 'Venerazione del Buddha, Meditazione e Recitazione del Pirit di Benedizione',
+        janDay: 'VENERDÌ',
+        janDate: '1 GENNAIO 2027',
+        jan1_7: 'Offerta di Kiribath, Venerazione del Buddha e Recitazione del Pirit di Benedizione',
+        jan1_930: 'Programma di Meditazione',
+        jan1_10: 'Venerazione del Buddha di Mezzogiorno (Offerta e Preghiera)',
+        jan1_14: 'Recitazione del Pirit di Benedizione',
+        jan1_17: 'Offerta di Bevande e Recitazione del Pirit di Benedizione',
+        venueLabel: 'LUOGO'
       }
     },
 
@@ -361,6 +379,24 @@
         intro:
           'Theravada Buddhist temple in Padua, established in 2016 — a sanctuary of peace, mindfulness, wisdom, and compassion.',
         rights: 'All rights reserved.'
+      },
+      newYear: {
+        eyebrow: 'SPECIAL NOTICE · 31 DECEMBER 2026 — 1 JANUARY 2027',
+        title: 'NEW YEAR 2027',
+        intro: 'Blessing Pirit Chanting and Special Spiritual Programme',
+        decDay: 'THURSDAY',
+        decDate: '31 DECEMBER 2026',
+        dec31_7: 'Kiribath offering (traditional milk-rice dish)',
+        dec31_1030: 'Midday Buddha Vandana (offering and worship)',
+        dec31_17: 'Buddha Vandana, meditation and blessing Pirit chanting',
+        janDay: 'FRIDAY',
+        janDate: '1 JANUARY 2027',
+        jan1_7: 'Kiribath offering, Buddha Vandana and blessing Pirit chanting',
+        jan1_930: 'Meditation programme',
+        jan1_10: 'Midday Buddha Vandana (offering and worship)',
+        jan1_14: 'Blessing Pirit chanting',
+        jan1_17: 'Beverage offering and blessing Pirit chanting',
+        venueLabel: 'VENUE'
       }
     }
   };
